@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-sudoku",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Classic 9x9 Sudoku puzzle with pencil marks, themes, and stats.",
   "keywords": [
     "pi-package",
