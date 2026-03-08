@@ -77,7 +77,7 @@ const themeKeys = Object.keys(THEMES);
 export default function piSudoku(pi: ExtensionAPI) {
   pi.registerCommand("sudoku", {
     description: "Play Sudoku. /sudoku [easy|medium|hard]",
-    execute: async (ctx, args) => {
+    handler: async (args, ctx) => {
       if (!ctx.hasUI) { ctx.ui.notify("Sudoku requires interactive mode", "error"); return; }
 
       const diff = ["easy", "medium", "hard"].includes(args.trim().toLowerCase()) ? args.trim().toLowerCase() : "medium";
