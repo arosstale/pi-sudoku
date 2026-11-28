@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-sudoku",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Classic 9x9 Sudoku puzzle with pencil marks, themes, and stats.",
   "keywords": [
     "pi-package",
@@ -13,8 +13,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-sudoku"
+    "url": "git+https://github.com/arosstale/pi-sudoku.git"
   },
   "extensions": [
     "extensions/pi-sudoku.ts"
@@ -28,9 +27,9 @@
       "./extensions/pi-sudoku.ts"
     ]
   },
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-sudoku",
+  "homepage": "https://github.com/arosstale/pi-sudoku#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-sudoku/issues"
   },
   "publishConfig": {
     "access": "public"
